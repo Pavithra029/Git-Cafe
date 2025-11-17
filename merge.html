@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Merging & Conflicts - Git Café ☕</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">☕ Git Café</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="basics.html">Basics</a></li>
+                <li><a href="push_pull.html">Push & Pull</a></li>
+                <li><a href="branches.html">Branches</a></li>
+                <li><a href="merge.html">Merge</a></li>
+                <li><a href="pull_request.html">Pull Request</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="container">
+        <div class="hero">
+            <h1>🤝 Merging & Conflicts</h1>
+            <p>When two chefs try to edit the same recipe... chaos! 😭☕</p>
+        </div>
+
+        <!-- What is Merging -->
+        <div class="card">
+            <h2>🤝 What is Merging?</h2>
+            <p>Merging is like <strong>mixing two recipe versions</strong> together! You have Chef A's recipe and Chef B's recipe, and you want to combine them into one perfect recipe.</p>
+            <div class="command-card">
+                <h3>The Process:</h3>
+                <p>Git tries to automatically combine Chef A and Chef B's changes. If they edited different parts, Git says "Cool, I got this!" and merges them smoothly.</p>
+                <code class="command-code">git merge feature-branch</code>
+            </div>
+        </div>
+
+        <!-- Auto Merges -->
+        <div class="card">
+            <h2>✨ Auto Merges (The Happy Path)</h2>
+            <p>When everything goes smoothly! Git automatically combines the changes because the chefs edited different parts of the recipe.</p>
+            <div class="command-card" style="background: linear-gradient(135deg, var(--mint-green) 0%, var(--pastel-pink) 100%);">
+                <h3>Example:</h3>
+                <p><strong>Chef A</strong> edited the "Ingredients" section</p>
+                <p><strong>Chef B</strong> edited the "Instructions" section</p>
+                <p><strong>Git:</strong> "Perfect! No conflicts, merging now! ✨"</p>
+            </div>
+            <div class="meme-banner">
+                <p>😎 When auto-merge works:</p>
+                <p style="font-size: 1.5rem; margin-top: 0.5rem;">"Git, you're the real MVP!"</p>
+            </div>
+        </div>
+
+        <!-- Merge Conflicts -->
+        <div class="card">
+            <h2>💀 Merge Conflicts (The Chaos)</h2>
+            <p>This is where things get spicy! Two chefs edited the <strong>same line</strong> of the recipe, and Git doesn't know which version to keep.</p>
+            <div class="command-card" style="background: linear-gradient(135deg, #FFB6C1 0%, #FFD6E8 100%);">
+                <h3>The Conflict Scenario:</h3>
+                <p><strong>Chef A's version:</strong> "Add more sugar 🍬"</p>
+                <p><strong>Chef B's version:</strong> "Add more salt 🧂"</p>
+                <p><strong>Git:</strong> "Bro what do I do? 😭☕"</p>
+            </div>
+            <div class="meme-banner">
+                <p>💀💀💀 Merge conflict starter pack:</p>
+                <ul style="text-align: left; display: inline-block; margin-top: 1rem;">
+                    <li>Two people editing the same file</li>
+                    <li>Git throwing error messages</li>
+                    <li>You questioning your life choices</li>
+                    <li>Googling "how to resolve merge conflict"</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Conflict Resolution -->
+        <div class="card">
+            <h2>🔧 Manual Conflict Resolution</h2>
+            <p>When Git can't auto-merge, you need to step in and decide which version to keep (or combine both)!</p>
+            <div class="command-card">
+                <h3>What Git shows you:</h3>
+                <pre style="background: var(--mocha-brown); color: var(--white); padding: 1rem; border-radius: 8px; overflow-x: auto; font-family: monospace; font-size: 0.9rem;">
+&lt;&lt;&lt;&lt;&lt;&lt;&lt; HEAD
+Add more sugar 🍬
+=======
+Add more salt 🧂
+&gt;&gt;&gt;&gt;&gt;&gt;&gt; feature-branch
+                </pre>
+                <p style="margin-top: 1rem; color: var(--text-light);">You need to choose: sugar? salt? or both? (maybe "Add sugar and salt"?)</p>
+            </div>
+        </div>
+
+        <!-- How to Resolve -->
+        <div class="card">
+            <h2>📝 How to Resolve Conflicts</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <h3>Step 1: Identify the Conflict</h3>
+                    <p>Git will tell you which files have conflicts. Look for the <code class="command-code">&lt;&lt;&lt;&lt;&lt;&lt;&lt;</code> markers!</p>
+                </div>
+                <div class="timeline-item">
+                    <h3>Step 2: Open the File</h3>
+                    <p>Open the conflicted file in your editor. You'll see both versions marked clearly.</p>
+                </div>
+                <div class="timeline-item">
+                    <h3>Step 3: Choose Your Version</h3>
+                    <p>Decide which version to keep, or combine them creatively! Delete the conflict markers and keep what you want.</p>
+                </div>
+                <div class="timeline-item">
+                    <h3>Step 4: Stage and Commit</h3>
+                    <p>After fixing, run:</p>
+                    <code class="command-code">git add filename.txt</code><br>
+                    <code class="command-code">git commit -m "Resolved merge conflict"</code>
+                </div>
+            </div>
+        </div>
+
+        <!-- Conflict Prevention Tips -->
+        <div class="card">
+            <h2>💡 Tips to Avoid Conflicts</h2>
+            <div class="command-card">
+                <h3>1. Communicate with your team! 👥</h3>
+                <p>Let others know what files you're working on.</p>
+            </div>
+            <div class="command-card" style="background: linear-gradient(135deg, var(--mint-green) 0%, var(--pastel-pink) 100%);">
+                <h3>2. Pull before you push! 🔄</h3>
+                <p>Always <code class="command-code">git pull</code> before starting work to get the latest changes.</p>
+            </div>
+            <div class="command-card">
+                <h3>3. Use feature branches! 🌿</h3>
+                <p>Work on separate branches for different features to minimize conflicts.</p>
+            </div>
+        </div>
+
+        <!-- Merge Commands -->
+        <div class="card">
+            <h2>🔧 Common Merge Commands</h2>
+            <div class="command-card">
+                <h3>Merge a branch into current branch:</h3>
+                <code class="command-code">git merge feature-branch</code>
+            </div>
+            <div class="command-card" style="background: linear-gradient(135deg, var(--mint-green) 0%, var(--pastel-pink) 100%);">
+                <h3>Abort a merge (if things go wrong):</h3>
+                <code class="command-code">git merge --abort</code>
+            </div>
+            <div class="command-card">
+                <h3>Check merge status:</h3>
+                <code class="command-code">git status</code>
+                <p style="margin-top: 0.5rem; color: var(--text-light);">Shows you if there are conflicts to resolve!</p>
+            </div>
+        </div>
+
+        <!-- Summary -->
+        <div class="card" style="background: linear-gradient(135deg, var(--pastel-pink) 0%, var(--mint-green) 100%);">
+            <h2>🎯 Quick Summary</h2>
+            <p><strong>Merging</strong> → Combining two recipe versions together</p>
+            <p><strong>Auto-merge</strong> → Git does it automatically (happy path!) ✨</p>
+            <p><strong>Conflict</strong> → Two chefs edited the same line (Git needs help) 💀</p>
+            <p><strong>Resolution</strong> → You decide which version to keep or combine both</p>
+        </div>
+
+        <!-- Navigation -->
+        <div class="text-center mt-2">
+            <a href="branches.html" class="btn btn-secondary">← Back to Branching</a>
+            <a href="pull_request.html" class="btn">Next: Pull Requests →</a>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>🍩 Made with love and lots of coffee at Git Café 🍩</p>
+        <p>© 2024 Git Café - Where Git meets Food</p>
+    </footer>
+</body>
+</html>
+

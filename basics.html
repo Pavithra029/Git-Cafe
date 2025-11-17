@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Git Basics - Git Café ☕</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">☕ Git Café</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="basics.html">Basics</a></li>
+                <li><a href="push_pull.html">Push & Pull</a></li>
+                <li><a href="branches.html">Branches</a></li>
+                <li><a href="merge.html">Merge</a></li>
+                <li><a href="pull_request.html">Pull Request</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="container">
+        <div class="hero">
+            <h1>🍰 Git Basics</h1>
+            <p>Your first steps in the Git Café kitchen!</p>
+        </div>
+
+        <!-- git init -->
+        <div class="card">
+            <h2>🔸 git init → Opening Your Café Kitchen</h2>
+            <p>This is where it all begins! When you run <code class="command-code">git init</code>, you're essentially opening a brand new recipe notebook (repository) in your café kitchen.</p>
+            <div class="command-card">
+                <h3>What happens?</h3>
+                <p>You get an empty recipe notebook ready to store all your cooking experiments. It's like setting up your workspace before you start cooking!</p>
+                <code class="command-code">git init</code>
+            </div>
+            <div class="meme-banner">
+                <p>😎 "I guess things are getting serious now..."</p>
+            </div>
+        </div>
+
+        <!-- git status -->
+        <div class="card">
+            <h2>🔸 git status → Checking What's On the Kitchen Table</h2>
+            <p>Want to know what ingredients you have out and what's ready to cook? <code class="command-code">git status</code> shows you everything that's happening in your kitchen right now.</p>
+            <div class="command-card">
+                <h3>What you'll see:</h3>
+                <ul style="margin-left: 2rem; color: var(--text-light);">
+                    <li>Files that are modified but not staged (ingredients on the counter)</li>
+                    <li>Files ready to be committed (ingredients in the mixing bowl)</li>
+                    <li>Untracked files (new ingredients you just bought)</li>
+                </ul>
+                <code class="command-code">git status</code>
+            </div>
+            <div class="meme-banner">
+                <p>🤣 Me running git status every 2 minutes:</p>
+                <p style="font-size: 1.5rem; margin-top: 0.5rem;">"Just checking... still there? Good."</p>
+            </div>
+        </div>
+
+        <!-- git add -->
+        <div class="card">
+            <h2>🔸 git add → Putting Ingredients Into the Bowl</h2>
+            <p>Before you can cook (commit), you need to gather your ingredients! <code class="command-code">git add</code> collects the files you want to include in your next recipe.</p>
+            <div class="command-card">
+                <h3>How it works:</h3>
+                <p>You're putting ingredients into a mixing bowl (staging area) before you actually start cooking. You can add specific files or all files at once!</p>
+                <code class="command-code">git add filename.txt</code><br>
+                <code class="command-code">git add .</code> (adds everything)
+            </div>
+            <p style="margin-top: 1rem; color: var(--text-light);">💡 Think of it like: "I need flour, sugar, and eggs for this cake" → you're selecting what goes into your recipe!</p>
+        </div>
+
+        <!-- git commit -->
+        <div class="card">
+            <h2>🔸 git commit → Baking the Dish & Saving the Recipe</h2>
+            <p>This is where the magic happens! <code class="command-code">git commit</code> is like taking a photo of your finished dish and writing down the recipe in your cookbook.</p>
+            <div class="command-card">
+                <h3>The process:</h3>
+                <p>You've mixed your ingredients (git add), now you bake it (commit) and save it with a message describing what you made!</p>
+                <code class="command-code">git commit -m "Your message here"</code>
+            </div>
+            <div class="meme-banner">
+                <p>🍕 Cute example commit message:</p>
+                <p style="font-size: 1.5rem; margin-top: 0.5rem; font-family: monospace;">"fixed stuff lol 🍕"</p>
+            </div>
+            <p style="margin-top: 1rem; color: var(--text-light);">💡 Each commit is like a snapshot of your recipe at that moment. You can always go back and see what you made!</p>
+        </div>
+
+        <!-- git log -->
+        <div class="card">
+            <h2>🔸 git log → Your Chef Diary (History of Recipes)</h2>
+            <p>Want to see all the recipes you've created? <code class="command-code">git log</code> shows you your entire cooking history!</p>
+            <div class="command-card">
+                <h3>What you'll see:</h3>
+                <ul style="margin-left: 2rem; color: var(--text-light);">
+                    <li>All your commits (recipes) in chronological order</li>
+                    <li>Who made each commit (chef name)</li>
+                    <li>When it was made (timestamp)</li>
+                    <li>What message was written (recipe description)</li>
+                </ul>
+                <code class="command-code">git log</code>
+            </div>
+            <p style="margin-top: 1rem; color: var(--text-light);">💡 It's like flipping through your cookbook and seeing all the dishes you've made, from newest to oldest!</p>
+        </div>
+
+        <!-- Summary Card -->
+        <div class="card" style="background: linear-gradient(135deg, var(--pastel-pink) 0%, var(--mint-green) 100%);">
+            <h2>🎯 Quick Summary</h2>
+            <p><strong>git init</strong> → Open your café kitchen</p>
+            <p><strong>git status</strong> → Check what's on the table</p>
+            <p><strong>git add</strong> → Put ingredients in the bowl</p>
+            <p><strong>git commit</strong> → Bake and save the recipe</p>
+            <p><strong>git log</strong> → Read your chef diary</p>
+        </div>
+
+        <!-- Navigation -->
+        <div class="text-center mt-2">
+            <a href="index.html" class="btn btn-secondary">← Back to Home</a>
+            <a href="push_pull.html" class="btn">Next: Push & Pull →</a>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>🍩 Made with love and lots of coffee at Git Café 🍩</p>
+        <p>© 2024 Git Café - Where Git meets Food</p>
+    </footer>
+</body>
+</html>
+

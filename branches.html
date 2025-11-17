@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Branching - Git Café ☕</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">☕ Git Café</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="basics.html">Basics</a></li>
+                <li><a href="push_pull.html">Push & Pull</a></li>
+                <li><a href="branches.html">Branches</a></li>
+                <li><a href="merge.html">Merge</a></li>
+                <li><a href="pull_request.html">Pull Request</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="container">
+        <div class="hero">
+            <h1>🌿 Branching</h1>
+            <p>Creating new recipe flavors without messing up the original!</p>
+        </div>
+
+        <!-- What is a Branch -->
+        <div class="card">
+            <h2>🍰 What is a Branch?</h2>
+            <p>Think of branches as <strong>new recipe flavors</strong>! You have your original classic recipe (main branch), and you want to experiment with a chocolate version without ruining the original. That's what branches are for!</p>
+            <div class="illustration">
+                🌿 main → 🍫 chocolate-experiment
+            </div>
+        </div>
+
+        <!-- Why Branches Exist -->
+        <div class="card">
+            <h2>🤔 Why Do Branches Exist?</h2>
+            <div class="command-card">
+                <h3>Safety First! 🛡️</h3>
+                <p>You can experiment with wild ideas (like "Chocolate Pani Puri Experiment 🍫🥲") without breaking your main recipe. If it doesn't work out, just delete the branch!</p>
+            </div>
+            <div class="command-card" style="background: linear-gradient(135deg, var(--mint-green) 0%, var(--pastel-pink) 100%);">
+                <h3>Team Collaboration! 👥</h3>
+                <p>Multiple chefs can work on different recipes (features) at the same time without stepping on each other's toes!</p>
+            </div>
+            <div class="command-card">
+                <h3>Feature Development! 🚀</h3>
+                <p>Each new feature gets its own branch. Working on a new dessert? Create a "dessert-feature" branch!</p>
+            </div>
+        </div>
+
+        <!-- git branch -->
+        <div class="card">
+            <h2>🔸 git branch → Creating a New Recipe Flavor</h2>
+            <p>Want to create a new branch? Use <code class="command-code">git branch</code> to see all your branches or create a new one!</p>
+            <div class="command-card">
+                <h3>Commands:</h3>
+                <p><strong>See all branches:</strong></p>
+                <code class="command-code">git branch</code>
+                <p style="margin-top: 1rem;"><strong>Create a new branch:</strong></p>
+                <code class="command-code">git branch chocolate-experiment</code>
+            </div>
+            <div class="meme-banner">
+                <p>🍫 Example branch names:</p>
+                <p style="font-size: 1.2rem; margin-top: 0.5rem;">"chocolate-pani-puri-experiment" 🍫🥲</p>
+                <p style="font-size: 1.2rem;">"add-more-sugar-feature" 🍰</p>
+                <p style="font-size: 1.2rem;">"fix-burnt-cookies" 🍪</p>
+            </div>
+        </div>
+
+        <!-- git checkout -->
+        <div class="card">
+            <h2>🔸 git checkout → Switching to a Different Recipe</h2>
+            <p>Want to work on a different branch? <code class="command-code">git checkout</code> lets you switch between branches (recipes)!</p>
+            <div class="command-card">
+                <h3>How to switch:</h3>
+                <code class="command-code">git checkout chocolate-experiment</code>
+                <p style="margin-top: 1rem; color: var(--text-light);">Now you're working on the chocolate experiment branch! All your commits will go here.</p>
+            </div>
+            <p style="margin-top: 1rem; color: var(--text-light);">💡 It's like switching from your classic recipe notebook to your experimental chocolate recipe notebook!</p>
+        </div>
+
+        <!-- git switch -->
+        <div class="card">
+            <h2>🔸 git switch → The Newer Way to Switch</h2>
+            <p><code class="command-code">git switch</code> is the newer, simpler way to switch branches! It's like <code class="command-code">git checkout</code> but specifically for branches.</p>
+            <div class="command-card">
+                <h3>Commands:</h3>
+                <p><strong>Switch to existing branch:</strong></p>
+                <code class="command-code">git switch chocolate-experiment</code>
+                <p style="margin-top: 1rem;"><strong>Create and switch to new branch:</strong></p>
+                <code class="command-code">git switch -c new-feature</code>
+            </div>
+            <p style="margin-top: 1rem; color: var(--text-light);">💡 <code class="command-code">git switch</code> is cleaner and less confusing than <code class="command-code">git checkout</code> for just switching branches!</p>
+        </div>
+
+        <!-- Feature Branches -->
+        <div class="card">
+            <h2>🎯 Feature Branches Explained</h2>
+            <p>Feature branches are like separate recipe notebooks for each new dish you're developing!</p>
+            <div class="command-card">
+                <h3>Typical Workflow:</h3>
+                <p><strong>1.</strong> Start from main: <code class="command-code">git checkout main</code></p>
+                <p><strong>2.</strong> Create feature branch: <code class="command-code">git switch -c add-dessert-menu</code></p>
+                <p><strong>3.</strong> Work on your feature (add, commit, etc.)</p>
+                <p><strong>4.</strong> When done, merge back to main (we'll learn this in the Merge page!)</p>
+            </div>
+        </div>
+
+        <!-- Visual Example -->
+        <div class="card">
+            <h2>🌳 Branch Tree Visualization</h2>
+            <div style="background: var(--soft-cream); padding: 2rem; border-radius: 15px; text-align: center;">
+                <p style="font-size: 1.2rem; margin-bottom: 1rem;"><strong>main</strong> (original recipe) 🍰</p>
+                <p style="font-size: 2rem; margin: 0.5rem 0;">↓</p>
+                <div style="display: flex; justify-content: space-around; flex-wrap: wrap; gap: 1rem; margin-top: 1rem;">
+                    <div>
+                        <p><strong>feature-1</strong> 🍫</p>
+                        <p style="font-size: 0.9rem; color: var(--text-light);">chocolate version</p>
+                    </div>
+                    <div>
+                        <p><strong>feature-2</strong> 🍓</p>
+                        <p style="font-size: 0.9rem; color: var(--text-light);">strawberry version</p>
+                    </div>
+                    <div>
+                        <p><strong>feature-3</strong> 🍪</p>
+                        <p style="font-size: 0.9rem; color: var(--text-light);">cookie version</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Summary -->
+        <div class="card" style="background: linear-gradient(135deg, var(--pastel-pink) 0%, var(--mint-green) 100%);">
+            <h2>🎯 Quick Summary</h2>
+            <p><strong>git branch</strong> → See or create branches (recipe flavors)</p>
+            <p><strong>git checkout</strong> → Switch to a different branch (old way)</p>
+            <p><strong>git switch</strong> → Switch to a different branch (new way, recommended!)</p>
+            <p><strong>Why branches?</strong> → Experiment safely without breaking main recipe!</p>
+        </div>
+
+        <!-- Navigation -->
+        <div class="text-center mt-2">
+            <a href="push_pull.html" class="btn btn-secondary">← Back to Push & Pull</a>
+            <a href="merge.html" class="btn">Next: Merging →</a>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>🍩 Made with love and lots of coffee at Git Café 🍩</p>
+        <p>© 2024 Git Café - Where Git meets Food</p>
+    </footer>
+</body>
+</html>
+

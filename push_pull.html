@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Push & Pull - Git Café ☕</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">☕ Git Café</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="basics.html">Basics</a></li>
+                <li><a href="push_pull.html">Push & Pull</a></li>
+                <li><a href="branches.html">Branches</a></li>
+                <li><a href="merge.html">Merge</a></li>
+                <li><a href="pull_request.html">Pull Request</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="container">
+        <div class="hero">
+            <h1>🍕 Push, Pull & Fetch</h1>
+            <p>Moving dishes between your kitchen and the café counter!</p>
+        </div>
+
+        <!-- git push -->
+        <div class="card">
+            <h2>🍕 git push → Sending Finished Dishes From Kitchen → Café Counter</h2>
+            <p>You've cooked something amazing in your kitchen (local repository), and now you want to share it with everyone at the café counter (remote repository like GitHub)!</p>
+            <div class="command-card">
+                <h3>The Complete Flow:</h3>
+                <p><strong>Step 1:</strong> <code class="command-code">git add .</code> → Gather ingredients</p>
+                <p><strong>Step 2:</strong> <code class="command-code">git commit -m "message"</code> → Cook the dish</p>
+                <p><strong>Step 3:</strong> <code class="command-code">git push</code> → Send to café counter!</p>
+            </div>
+            <div class="meme-banner">
+                <p>😎🔥 Me after pushing 57 commits named "final_v2_real_this_time":</p>
+                <p style="font-size: 1.5rem; margin-top: 0.5rem;">"This time it's REALLY final, I swear!"</p>
+            </div>
+            <p style="margin-top: 1rem; color: var(--text-light);">💡 Think of it like: Your kitchen (local) → Café counter (remote). Everyone can now see and enjoy your dish!</p>
+        </div>
+
+        <!-- git pull -->
+        <div class="card">
+            <h2>🥤 git pull → Bringing New Ingredients From Store & Mixing Them In</h2>
+            <p>Someone else added new recipes to the café cookbook, and you want to get them! <code class="command-code">git pull</code> brings those changes to your kitchen AND automatically mixes them with your current work.</p>
+            <div class="command-card">
+                <h3>What git pull does:</h3>
+                <p><strong>git pull = git fetch + git merge</strong></p>
+                <p>It's like going to the store, buying new ingredients, AND immediately adding them to your current recipe!</p>
+                <code class="command-code">git pull</code>
+            </div>
+            <p style="margin-top: 1rem; color: var(--text-light);">💡 This is super useful when working in a team! You get everyone's latest changes and merge them automatically.</p>
+        </div>
+
+        <!-- git fetch -->
+        <div class="card">
+            <h2>🍪 git fetch → Checking Store Inventory Without Buying Anything</h2>
+            <p>Want to see what new ingredients are available at the store, but not ready to buy them yet? <code class="command-code">git fetch</code> lets you peek without actually bringing anything home!</p>
+            <div class="command-card">
+                <h3>What happens:</h3>
+                <p>You check what's new at the remote repository (store), but you don't automatically merge it into your kitchen. You can review first, then decide if you want to pull!</p>
+                <code class="command-code">git fetch</code>
+            </div>
+            <div class="meme-banner">
+                <p>🤣 fetch = opening fridge at 2am just to look:</p>
+                <p style="font-size: 1.5rem; margin-top: 0.5rem;">"Hmm, what's in there? Not hungry, just curious..."</p>
+            </div>
+            <p style="margin-top: 1rem; color: var(--text-light);">💡 Use fetch when you want to see what changed without automatically merging. It's safer if you're not sure about conflicts!</p>
+        </div>
+
+        <!-- Comparison Table -->
+        <div class="card">
+            <h2>📊 Pull vs Fetch - Quick Comparison</h2>
+            <table class="comparison-table">
+                <thead>
+                    <tr>
+                        <th>Command</th>
+                        <th>What It Does</th>
+                        <th>Café Metaphor</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>git pull</strong></td>
+                        <td>Fetches + Merges automatically</td>
+                        <td>Go to store, buy ingredients, mix them in immediately</td>
+                    </tr>
+                    <tr>
+                        <td><strong>git fetch</strong></td>
+                        <td>Only fetches, doesn't merge</td>
+                        <td>Check store inventory, but don't buy anything yet</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- When to Use What -->
+        <div class="card">
+            <h2>🎯 When to Use What?</h2>
+            <div class="command-card">
+                <h3>Use <code class="command-code">git pull</code> when:</h3>
+                <ul style="margin-left: 2rem; color: var(--text-light);">
+                    <li>You're sure there won't be conflicts</li>
+                    <li>You want to quickly sync with remote</li>
+                    <li>You're working on a simple project</li>
+                </ul>
+            </div>
+            <div class="command-card" style="background: linear-gradient(135deg, var(--mint-green) 0%, var(--pastel-pink) 100%);">
+                <h3>Use <code class="command-code">git fetch</code> when:</h3>
+                <ul style="margin-left: 2rem; color: var(--text-light);">
+                    <li>You want to review changes first</li>
+                    <li>You're worried about conflicts</li>
+                    <li>You want more control over merging</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Summary -->
+        <div class="card" style="background: linear-gradient(135deg, var(--pastel-pink) 0%, var(--mint-green) 100%);">
+            <h2>🎯 Quick Summary</h2>
+            <p><strong>git push</strong> → Send your dishes to the café counter (local → remote)</p>
+            <p><strong>git pull</strong> → Get new ingredients AND mix them in (fetch + merge)</p>
+            <p><strong>git fetch</strong> → Just check what's new, don't buy yet (fetch only)</p>
+        </div>
+
+        <!-- Navigation -->
+        <div class="text-center mt-2">
+            <a href="basics.html" class="btn btn-secondary">← Back to Basics</a>
+            <a href="branches.html" class="btn">Next: Branching →</a>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>🍩 Made with love and lots of coffee at Git Café 🍩</p>
+        <p>© 2024 Git Café - Where Git meets Food</p>
+    </footer>
+</body>
+</html>
+

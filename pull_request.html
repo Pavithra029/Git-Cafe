@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pull Request Workflow - Git Café ☕</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">☕ Git Café</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="basics.html">Basics</a></li>
+                <li><a href="push_pull.html">Push & Pull</a></li>
+                <li><a href="branches.html">Branches</a></li>
+                <li><a href="merge.html">Merge</a></li>
+                <li><a href="pull_request.html">Pull Request</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="container">
+        <div class="hero">
+            <h1>🧾 Pull Request Workflow</h1>
+            <p>Asking the Head Chef to approve your recipe before adding it to the main cookbook!</p>
+        </div>
+
+        <!-- What is a PR -->
+        <div class="card">
+            <h2>🍰 What is a Pull Request?</h2>
+            <p>A Pull Request (PR) is like <strong>asking the Head Chef to review your new recipe</strong> before it gets added to the main café cookbook. It's a way to get feedback, discuss changes, and make sure everything is perfect before merging!</p>
+            <div class="meme-banner">
+                <p>👨‍🍳 PR = "Hey Head Chef, can you check my recipe? I think it's good but want your opinion!"</p>
+            </div>
+        </div>
+
+        <!-- Step-by-Step Timeline -->
+        <div class="card">
+            <h2>📋 The Complete PR Workflow (Step-by-Step)</h2>
+            
+            <div class="timeline">
+                <div class="timeline-item">
+                    <h3>🥣 Step 1 — Create a Branch</h3>
+                    <p>Start by creating a new branch for your feature. Think of it as trying a new recipe flavor!</p>
+                    <code class="command-code">git switch -c new-dessert-feature</code>
+                    <p style="margin-top: 0.5rem; color: var(--text-light);">💡 You're now working on your experimental recipe!</p>
+                </div>
+
+                <div class="timeline-item">
+                    <h3>🍰 Step 2 — Cook & Commit Changes</h3>
+                    <p>Make your changes, add your files, and commit them. Your new dish is ready for tasting!</p>
+                    <code class="command-code">git add .</code><br>
+                    <code class="command-code">git commit -m "Added chocolate cake recipe"</code>
+                    <p style="margin-top: 0.5rem; color: var(--text-light);">💡 You can make multiple commits on your branch!</p>
+                </div>
+
+                <div class="timeline-item">
+                    <h3>📤 Step 3 — Push the Branch</h3>
+                    <p>Send your sample dish to the café review counter (push to remote repository).</p>
+                    <code class="command-code">git push origin new-dessert-feature</code>
+                    <p style="margin-top: 0.5rem; color: var(--text-light);">💡 Now your branch exists on GitHub/GitLab/etc!</p>
+                </div>
+
+                <div class="timeline-item">
+                    <h3>🧾 Step 4 — Create a Pull Request</h3>
+                    <p>On GitHub/GitLab, click "New Pull Request" and ask the chef to review your changes!</p>
+                    <div class="meme-banner" style="margin-top: 1rem;">
+                        <p>😎🔥 PR Title examples:</p>
+                        <p style="font-size: 1.2rem; margin-top: 0.5rem;">"fixed everything in universe"</p>
+                        <p style="font-size: 1.2rem;">"Added new dessert menu (WIP)"</p>
+                        <p style="font-size: 1.2rem;">"Please review my recipe 🍰"</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <h3>👨‍🍳 Step 5 — Code Review</h3>
+                    <p>The reviewer chef (or Head Chef) looks at your recipe and gives feedback. They might ask questions or suggest improvements!</p>
+                    <p style="color: var(--text-light);">💡 This is collaborative! You can discuss changes in comments.</p>
+                </div>
+
+                <div class="timeline-item">
+                    <h3>🧂 Step 6 — Requested Changes</h3>
+                    <p>The reviewer might ask for changes. Don't worry, this is normal!</p>
+                    <div class="meme-banner" style="margin-top: 1rem;">
+                        <p>💬 Common feedback:</p>
+                        <p style="font-size: 1.1rem; margin-top: 0.5rem;">"You added too much masala."</p>
+                        <p style="font-size: 1.1rem;">"Why is the dosa purple??"</p>
+                        <p style="font-size: 1.1rem;">"Can you add more comments to the recipe?"</p>
+                    </div>
+                    <p style="margin-top: 1rem; color: var(--text-light);">💡 Make the changes, commit again, and push. The PR updates automatically!</p>
+                </div>
+
+                <div class="timeline-item">
+                    <h3>🎉 Step 7 — Approve + Merge</h3>
+                    <p>Once approved, the Head Chef merges your PR! Your recipe officially enters the main cookbook! 🎊</p>
+                    <code class="command-code">git merge new-dessert-feature</code>
+                    <p style="margin-top: 0.5rem; color: var(--text-light);">💡 Your changes are now part of the main branch!</p>
+                </div>
+
+                <div class="timeline-item" style="background: linear-gradient(135deg, #FFB6C1 0%, #FFD6E8 100%);">
+                    <h3>💀 Step 8 — Conflict in PR (The Nightmare)</h3>
+                    <p>Sometimes, the main branch has changed since you created your branch, causing conflicts!</p>
+                    <div class="meme-banner" style="margin-top: 1rem;">
+                        <p>😭 When PR says:</p>
+                        <p style="font-size: 1.5rem; margin-top: 0.5rem; font-weight: bold;">"Cannot merge due to conflicts"</p>
+                    </div>
+                    <p style="margin-top: 1rem; color: var(--text-light);">💡 Solution: Pull the latest main, merge it into your branch, resolve conflicts, and push again!</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- PR Best Practices -->
+        <div class="card">
+            <h2>✨ Pull Request Best Practices</h2>
+            <div class="command-card">
+                <h3>1. Write Clear Titles & Descriptions 📝</h3>
+                <p>Explain what your PR does and why. Help reviewers understand your changes!</p>
+            </div>
+            <div class="command-card" style="background: linear-gradient(135deg, var(--mint-green) 0%, var(--pastel-pink) 100%);">
+                <h3>2. Keep PRs Small 🎯</h3>
+                <p>Smaller PRs are easier to review. One feature per PR is ideal!</p>
+            </div>
+            <div class="command-card">
+                <h3>3. Link Related Issues 🔗</h3>
+                <p>If your PR fixes an issue, mention it! "Fixes #123" automatically links them.</p>
+            </div>
+            <div class="command-card" style="background: linear-gradient(135deg, var(--mint-green) 0%, var(--pastel-pink) 100%);">
+                <h3>4. Respond to Feedback Positively 😊</h3>
+                <p>Code review is about learning! Take feedback gracefully and ask questions if needed.</p>
+            </div>
+        </div>
+
+        <!-- PR States -->
+        <div class="card">
+            <h2>📊 PR States Explained</h2>
+            <table class="comparison-table">
+                <thead>
+                    <tr>
+                        <th>State</th>
+                        <th>What It Means</th>
+                        <th>Café Metaphor</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Draft</strong></td>
+                        <td>Still working on it</td>
+                        <td>Recipe is still in the oven</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Open</strong></td>
+                        <td>Ready for review</td>
+                        <td>Recipe is on the counter, waiting for chef approval</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Changes Requested</strong></td>
+                        <td>Needs fixes</td>
+                        <td>Chef says "needs more salt"</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Approved</strong></td>
+                        <td>Ready to merge</td>
+                        <td>Chef approved! Ready to add to cookbook</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Merged</strong></td>
+                        <td>Successfully merged</td>
+                        <td>Recipe is now in the main cookbook! 🎉</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- Related Topics -->
+        <div class="card">
+            <h2>🔗 Related Topics</h2>
+            <p>To fully understand PRs, make sure you know about:</p>
+            <div class="button-grid">
+                <a href="branches.html" class="btn btn-secondary">Learn Branching 🌿</a>
+                <a href="merge.html" class="btn btn-secondary">Learn Merging 🤝</a>
+            </div>
+        </div>
+
+        <!-- Summary -->
+        <div class="card" style="background: linear-gradient(135deg, var(--pastel-pink) 0%, var(--mint-green) 100%);">
+            <h2>🎯 Quick Summary</h2>
+            <p><strong>Pull Request</strong> → Ask Head Chef to review your recipe before adding to main cookbook</p>
+            <p><strong>Workflow:</strong> Create branch → Commit → Push → Create PR → Review → Approve → Merge</p>
+            <p><strong>Purpose:</strong> Get feedback, ensure quality, and collaborate safely!</p>
+        </div>
+
+        <!-- Navigation -->
+        <div class="text-center mt-2">
+            <a href="merge.html" class="btn btn-secondary">← Back to Merging</a>
+            <a href="about.html" class="btn">Next: About →</a>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>🍩 Made with love and lots of coffee at Git Café 🍩</p>
+        <p>© 2024 Git Café - Where Git meets Food</p>
+    </footer>
+</body>
+</html>
+
